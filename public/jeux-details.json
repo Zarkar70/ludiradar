@@ -21293,6 +21293,20 @@
     "nom": "Sushi Boat",
     "source": ""
   },
+  "sweet-lands": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "Sweet Lands",
+    "source": ""
+  },
   "swindler-s-chest-emerald-skulls-and-goblin-vaults": {
     "ageMinimum": null,
     "auteurs": [],
