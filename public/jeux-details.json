@@ -21447,6 +21447,20 @@
     "nom": "T-shirt - Dice",
     "source": ""
   },
+  "t-shirt-force-meeple": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "T-shirt - Force Meeple",
+    "source": ""
+  },
   "t-shirt-meeple-vert-2026": {
     "ageMinimum": null,
     "auteurs": [],
@@ -21503,6 +21517,20 @@
     "nom": "T-shirt - Shelf of Shame/Hope",
     "source": ""
   },
+  "t-shirt-star-meeple": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "T-shirt - Star Meeple",
+    "source": ""
+  },
   "t-shirt-the-board-conqueror": {
     "ageMinimum": null,
     "auteurs": [],
@@ -21515,6 +21543,20 @@
     "joueursMax": null,
     "joueursMin": null,
     "nom": "T-shirt - The Board Conqueror",
+    "source": ""
+  },
+  "t-shirt-tiny-epic": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "T-shirt - Tiny Epic",
     "source": ""
   },
   "t-shirt-victory-path": {
