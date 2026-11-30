@@ -15679,6 +15679,20 @@
     "nom": "Pack Tag Team + tapis officiels  - Scorpion Masqué",
     "source": ""
   },
+  "pack-take-time": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "Pack Take Time",
+    "source": ""
+  },
   "pack-tiletum-extension": {
     "ageMinimum": null,
     "auteurs": [],
