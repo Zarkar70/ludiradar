@@ -19641,6 +19641,34 @@
     "nom": "Pitchgames Soccer",
     "source": ""
   },
+  "pizza-love": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "Pizza Love",
+    "source": ""
+  },
+  "pizza-love-le-jeu-de-plateau": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "Pizza Love - Le Jeu de Plateau",
+    "source": ""
+  },
   "planta-nubo": {
     "ageMinimum": null,
     "auteurs": [],
@@ -24259,6 +24287,20 @@
     "joueursMax": null,
     "joueursMin": null,
     "nom": "Star Wars: Legion – Wet-Weather Gear Stormtroopers",
+    "source": ""
+  },
+  "star-wars-shatterpoint-decisive-conflict-mission-pack": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "Star Wars: Shatterpoint -Decisive Conflict Mission Pack",
     "source": ""
   },
   "star-wars-unlimited-crepuscule-de-la-republique-24-boosters": {
