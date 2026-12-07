@@ -3541,6 +3541,20 @@
     "nom": "Bonne Presse",
     "source": ""
   },
+  "bonnie-and-clyde-love-and-death": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "Bonnie and Clyde, love and death",
+    "source": ""
+  },
   "book-nook-a-midsummer-night-s-dream": {
     "ageMinimum": null,
     "auteurs": [],
@@ -4239,6 +4253,20 @@
     "joueursMax": null,
     "joueursMin": null,
     "nom": "Café de Fleur : L'art de la Marqueterie",
+    "source": ""
+  },
+  "cafe-de-fleur-l-art-de-la-marqueterie-2nde-edition": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "Café de Fleur : L'Art de la Marqueterie 2nde édition",
     "source": ""
   },
   "cafe-de-fleur-l-art-de-la-marqueterie-michael-kiesling-matagot": {
@@ -18199,6 +18227,20 @@
     "nom": "One Piece Le Jeu de Cartes : Deck pour Débutant 34 - Charlotte Katakuri",
     "source": ""
   },
+  "oniria": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "Oniria",
+    "source": ""
+  },
   "open-season": {
     "ageMinimum": null,
     "auteurs": [],
@@ -30209,6 +30251,20 @@
     "joueursMax": null,
     "joueursMin": null,
     "nom": "Xylo - Chris Wray - Origames",
+    "source": ""
+  },
+  "yeast-card-project": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "Yeast Card Project",
     "source": ""
   },
   "ynaros-fallin-deluxe-edition": {
