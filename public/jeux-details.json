@@ -5053,6 +5053,20 @@
     "nom": "Chaussettes - D6",
     "source": ""
   },
+  "chaussettes-hex-de-noel-rouge": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "Chaussettes - Hex de Noël - Rouge",
+    "source": ""
+  },
   "chaussettes-hexagone-vert": {
     "ageMinimum": null,
     "auteurs": [],
@@ -10875,6 +10889,20 @@
     "joueursMax": null,
     "joueursMin": null,
     "nom": "Greenville 1989",
+    "source": ""
+  },
+  "greenwood-super-meeple": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "Greenwood - Super Meeple",
     "source": ""
   },
   "grille-placement-de-tuiles-type-carcassonne": {
