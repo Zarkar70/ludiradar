@@ -25745,6 +25745,20 @@
     "nom": "Recent Toys - Equal 7 / Égal Sept",
     "source": ""
   },
+  "red-leaf-university-edition-retail": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "Red Leaf University (Edition Retail)",
+    "source": ""
+  },
   "red-north": {
     "ageMinimum": null,
     "auteurs": [],
@@ -31959,6 +31973,20 @@
     "joueursMax": null,
     "joueursMin": null,
     "nom": "The Game Master's Book of Random Encounters",
+    "source": ""
+  },
+  "the-goonies-ne-disent-jamais-mourir": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "The Goonies – Ne Disent Jamais Mourir",
     "source": ""
   },
   "the-great-split": {
