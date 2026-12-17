@@ -2883,6 +2883,34 @@
     "nom": "Army of the Dead (Zombicide system) - CMON",
     "source": ""
   },
+  "army-painter-green-stuff": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "Army Painter - Green Stuff",
+    "source": ""
+  },
+  "army-painter-hobby-tool-kit": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "Army Painter - Hobby Tool Kit",
+    "source": ""
+  },
   "artis-opus-poignee-de-peintres-egg": {
     "ageMinimum": null,
     "auteurs": [],
@@ -22537,6 +22565,20 @@
     "joueursMax": null,
     "joueursMin": null,
     "nom": "Pack Dice Throne : Saison 2",
+    "source": ""
+  },
+  "pack-endeavor-eaux-profondes": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "Pack Endeavor - Eaux Profondes",
     "source": ""
   },
   "pack-feya-s-swamp-avec-stickers": {
