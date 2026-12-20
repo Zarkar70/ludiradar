@@ -31597,6 +31597,20 @@
     "nom": "Tea Garden",
     "source": ""
   },
+  "tea-rum": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "Tea & Rum",
+    "source": ""
+  },
   "team-km": {
     "ageMinimum": null,
     "auteurs": [],
