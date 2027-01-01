@@ -97,6 +97,34 @@
     "nom": "1920 - Wallstreet",
     "source": ""
   },
+  "1989-saison-1-etrange-france": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "1989 - Saison 1 - Etrange France",
+    "source": ""
+  },
+  "1989-saison-1-etrange-france-pdf": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "1989 - Saison 1 - Etrange France - PDF",
+    "source": ""
+  },
   "2-blocs-yams": {
     "ageMinimum": null,
     "auteurs": [],
@@ -11645,6 +11673,34 @@
     "joueursMax": null,
     "joueursMin": null,
     "nom": "Etherstone - Virginio Gigli, Simone Luciani - Thundergryph Games",
+    "source": ""
+  },
+  "etrange-france-livre-univers": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "Etrange France - Livre Univers",
+    "source": ""
+  },
+  "etrange-france-livre-univers-pdf": {
+    "ageMinimum": null,
+    "auteurs": [],
+    "categories": [],
+    "dateEnrichissement": null,
+    "description": "",
+    "dureeMinutes": null,
+    "ean": "",
+    "editeur": "",
+    "joueursMax": null,
+    "joueursMin": null,
+    "nom": "Etrange France - Livre Univers - PDF",
     "source": ""
   },
   "ettin-l-union-fait-la-force": {
